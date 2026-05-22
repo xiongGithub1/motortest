@@ -1,0 +1,165 @@
+################################################################################
+# Automatically-generated file. Do not edit!
+################################################################################
+
+PROJ 	= NewPositionControl
+PRODDIR = D:\Program Files (x86)\TASKING\TriCore v6.2r2\ctc
+
+-include "..\makefile.init"
+
+all :
+
+-include "subdir.mk"
+-include "AppSw\Main_Application\subdir.mk"
+-include "AppSw\System_Application\Communication\subdir.mk"
+-include "AppSw\System_Application\FrictionBrakeControl\subdir.mk"
+-include "AppSw\System_Application\LinearSensorControl\subdir.mk"
+-include "AppSw\System_Application\PmsmFoc\Configuration\subdir.mk"
+-include "AppSw\System_Application\PmsmFoc\ControlModules\subdir.mk"
+-include "AppSw\System_Application\PmsmFoc\Libraries\Filter\subdir.mk"
+-include "AppSw\System_Application\PmsmFoc\Libraries\Math\subdir.mk"
+-include "AppSw\System_Application\PmsmFoc\Libraries\MotorDrive\subdir.mk"
+-include "AppSw\System_Application\PmsmFoc\Matlab\subdir.mk"
+-include "AppSw\System_Application\PmsmFoc\MidSys\subdir.mk"
+-include "AppSw\System_Application\SolenoidControl\subdir.mk"
+-include "AppSw\System_Application\Subprogram\subdir.mk"
+-include "AppSw\System_Application\testfiles\subdir.mk"
+-include "AppSw\System_Application\VarManage\subdir.mk"
+-include "AppSw\Tricore\Communication\MCMCAN\subdir.mk"
+-include "AppSw\Tricore\ExtDevDrivers\FPT183\subdir.mk"
+-include "AppSw\Tricore\ExtDevDrivers\HAL3930\subdir.mk"
+-include "AppSw\Tricore\ExtDevDrivers\TAS2143\subdir.mk"
+-include "AppSw\Tricore\ExtDevDrivers\TLE5012\subdir.mk"
+-include "AppSw\Tricore\ExtDevDrivers\TLE9180\subdir.mk"
+-include "AppSw\Tricore\ExtDevDrivers\TLF35584\subdir.mk"
+-include "AppSw\Tricore\ExtDevDrivers\TPIC7218\subdir.mk"
+-include "AppSw\Tricore\ExtDevInit\subdir.mk"
+-include "AppSw\Tricore\Interrupts\subdir.mk"
+-include "AppSw\Tricore\MCU_Monitoring\subdir.mk"
+-include "AppSw\Tricore\MCU_Peripherals_Init\subdir.mk"
+-include "AppSw\Tricore\MCU_UCB_Config\subdir.mk"
+-include "Configurations\subdir.mk"
+-include "Configurations\Debug\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\_Impl\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\_Lib\DataHandling\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\_Lib\InternalMux\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\_PinMap\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Asclin\Asc\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Asclin\Lin\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Asclin\Spi\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Asclin\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Can\Can\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Can\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Ccu6\Icu\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Ccu6\PwmBc\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Ccu6\PwmHl\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Ccu6\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Ccu6\Timer\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Ccu6\TimerWithTrigger\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Ccu6\TPwm\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Convctrl\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Cpu\Irq\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Cpu\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Cpu\Trap\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Dma\Dma\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Dma\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Dts\Dts\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Dts\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Edsadc\Edsadc\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Edsadc\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Eray\Eray\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Eray\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Evadc\Adc\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Evadc\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Fce\Crc\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Fce\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Flash\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Geth\Eth\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Geth\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gpt12\IncrEnc\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gpt12\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gtm\Atom\Dtm_PwmHl\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gtm\Atom\Pwm\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gtm\Atom\PwmHl\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gtm\Atom\Timer\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gtm\Pwm\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gtm\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gtm\Tim\In\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gtm\Tim\Timer\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gtm\Tom\Dtm_PwmHl\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gtm\Tom\Pwm\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gtm\Tom\PwmHl\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gtm\Tom\Timer\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Gtm\Trig\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Hssl\Hssl\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Hssl\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\I2c\I2c\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\I2c\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Iom\Driver\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Iom\Iom\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Iom\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Msc\Msc\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Msc\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Mtu\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Pms\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Port\Io\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Port\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Psi5\Psi5\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Psi5\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Psi5s\Psi5s\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Psi5s\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Qspi\SpiMaster\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Qspi\SpiSlave\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Qspi\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Scu\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Sent\Sent\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Sent\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Smu\Smu\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Smu\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Src\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Stm\Std\subdir.mk"
+-include "Libraries\iLLD\TC36A\Tricore\Stm\Timer\subdir.mk"
+-include "Libraries\Infra\Platform\Tricore\Compilers\subdir.mk"
+-include "Libraries\Infra\Ssw\TC36A\Tricore\subdir.mk"
+-include "Libraries\Service\CpuGeneric\If\subdir.mk"
+-include "Libraries\Service\CpuGeneric\StdIf\subdir.mk"
+-include "Libraries\Service\CpuGeneric\SysSe\Bsp\subdir.mk"
+-include "Libraries\Service\CpuGeneric\SysSe\Comm\subdir.mk"
+-include "Libraries\Service\CpuGeneric\SysSe\General\subdir.mk"
+-include "Libraries\Service\CpuGeneric\SysSe\Math\subdir.mk"
+-include "Libraries\Service\CpuGeneric\SysSe\Time\subdir.mk"
+-include "PinMapper\subdir.mk"
+-include "..\makefile.defs"
+
+PCP_FILES :=
+EXT_LIBRARIES =
+
+all : "NewPositionControl.elf"
+
+"NewPositionControl.elf" : $(OBJ_FILES) $(EXT_LIBRARIES) ".NewPositionControl.elf.opt"
+	@echo Linking to ${@F}
+	@"${PRODDIR}\bin\cctc" -f ".NewPositionControl.elf.opt"
+
+".NewPositionControl.elf.opt" : .refresh
+	@argfile ".NewPositionControl.elf.opt" -o "NewPositionControl.elf" $(OBJ_FILES) $(EXT_LIBRARIES) $(PCP_FILES)  -Ctc36x --lsl-core=vtc -t -I"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl" "E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Lcf_Tasking_Tricore_Tc.lsl" -Wl-OtxycL --no-map-file -Wl--map-file="${PROJ}.mapxml":XML -Wl-mcrfiklSmNOduQ -Wl--error-limit=42 -g --fp-model=3 -Wl--dep-file=".NewPositionControl.elf.d" -Wl--make-target="NewPositionControl.elf"
+DEPENDENCY_FILES += ".NewPositionControl.elf.d"
+-include $(DEPENDENCY_FILES)
+
+$(EXT_LIBRARIES) : .dummy
+
+GENERATED_FILES += "NewPositionControl.elf" "NewPositionControl*.sre" "NewPositionControl*.hex" "NewPositionControl.map*" "NewPositionControl.mdf" ".NewPositionControl.elf.opt" ".NewPositionControl.elf.d"
+-include "..\makefile.targets"
+
+
+clean : ".clean.opt"
+	@echo Cleaning
+	@rm -f -m ".clean.opt"
+
+".clean.opt" : .refresh
+	@argfile ".clean.opt" $(GENERATED_FILES) $(OPTIONAL_FILES)
+
+GENERATED_FILES += ".clean.opt"
+OPTIONAL_FILES +=  "*.pre" "*.lst" "*.p.o" "*.p.a"
+
+
+.PHONY : .dummy .refresh

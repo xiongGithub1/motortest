@@ -1,0 +1,117 @@
+VERSION ""
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+BO_ 256 FOC_Current_Info: 8 Vector__XXX
+ SG_ idqRef_real : 0|16@1- (0.01,0) [-327.68|327.67] "A" Vector__XXX
+ SG_ idqRef_imag : 16|16@1- (0.01,0) [-327.68|327.67] "A" Vector__XXX
+ SG_ idqMeas_real : 32|16@1- (0.01,0) [-327.68|327.67] "A" Vector__XXX
+ SG_ idqMeas_imag : 48|16@1- (0.01,0) [-327.68|327.67] "A" Vector__XXX
+
+BO_ 257 FOC_Voltage_Current_AB: 8 Vector__XXX
+ SG_ vdqRef_real : 0|16@1- (0.01,0) [-327.68|327.67] "V" Vector__XXX
+ SG_ vdqRef_imag : 16|16@1- (0.01,0) [-327.68|327.67] "V" Vector__XXX
+ SG_ iab_real : 32|16@1- (0.01,0) [-327.68|327.67] "A" Vector__XXX
+ SG_ iab_imag : 48|16@1- (0.01,0) [-327.68|327.67] "A" Vector__XXX
+
+BO_ 258 FOC_Voltage_AB_Bemf: 8 Vector__XXX
+ SG_ vabRef_real : 0|16@1- (0.01,0) [-327.68|327.67] "V" Vector__XXX
+ SG_ vabRef_imag : 16|16@1- (0.01,0) [-327.68|327.67] "V" Vector__XXX
+ SG_ vabBemf_real : 32|16@1- (0.01,0) [-327.68|327.67] "V" Vector__XXX
+ SG_ vabBemf_imag : 48|16@1- (0.01,0) [-327.68|327.67] "V" Vector__XXX
+
+BO_ 259 FOC_Phase_Current: 8 Vector__XXX
+ SG_ iPhaseU : 0|16@1- (0.01,0) [-327.68|327.67] "A" Vector__XXX
+ SG_ iPhaseV : 16|16@1- (0.01,0) [-327.68|327.67] "A" Vector__XXX
+ SG_ iPhaseW : 32|16@1- (0.01,0) [-327.68|327.67] "A" Vector__XXX
+ SG_ reserved : 48|16@1- (1,0) [-32768|32767] "" Vector__XXX
+
+BO_ 260 FW_Control_Voltage1: 8 Vector__XXX
+ SG_ Vdc : 0|16@1+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ Vmax : 16|16@1+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ Vs_ref : 32|16@1+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ Vs_fbk : 48|16@1+ (0.01,0) [0|655.35] "V" Vector__XXX
+
+BO_ 261 FW_Control_Current: 8 Vector__XXX
+ SG_ Vs_err : 0|16@1- (0.01,0) [-327.68|327.67] "V" Vector__XXX
+ SG_ Id_ref : 16|16@1- (0.01,0) [-327.68|327.67] "A" Vector__XXX
+ SG_ Iq_ref : 32|16@1- (0.01,0) [-327.68|327.67] "A" Vector__XXX
+ SG_ Id_ref_fw : 48|16@1- (0.01,0) [-327.68|327.67] "A" Vector__XXX
+
+BO_ 262 FW_Control_Speed: 8 Vector__XXX
+ SG_ Id_max : 0|16@1- (0.01,0) [-327.68|327.67] "A" Vector__XXX
+ SG_ BaseSpeedRPM : 16|16@1- (1,0) [-32768|32767] "RPM" Vector__XXX
+ SG_ SpeedRPM : 32|16@1- (1,0) [-32768|32767] "RPM" Vector__XXX
+ SG_ CornerSpeedRPM : 48|16@1- (1,0) [-32768|32767] "RPM" Vector__XXX
+
+BO_ 263 FW_Control_Status: 8 Vector__XXX
+ SG_ mode : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ fwActive : 8|8@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ fwDepth : 16|16@1+ (0.001,0) [0|65.535] "" Vector__XXX
+
+CM_ BO_ 256 "FOC current reference and measured values in DQ frame";
+CM_ BO_ 257 "FOC voltage reference (DQ) and current (Alpha/Beta)";
+CM_ BO_ 258 "FOC voltage reference and BEMF in Alpha/Beta frame";
+CM_ BO_ 259 "FOC three phase current measurements (Iu, Iv, Iw)";
+CM_ BO_ 260 "Flux Weakening control voltage parameters";
+CM_ BO_ 261 "Flux Weakening control current references";
+CM_ BO_ 262 "Flux Weakening control speed parameters";
+CM_ BO_ 263 "Flux Weakening control status and mode";
+
+BA_DEF_ BO_ "VFrameFormat" ENUM "StandardCAN","ExtendedCAN","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","StandardCAN_FD","ExtendedCAN_FD";
+BA_DEF_ "BusType" STRING ;
+BA_DEF_ BO_ "GenMsgCycleTime" INT 0 65535;
+
+BA_DEF_DEF_ "VFrameFormat" "StandardCAN";
+BA_DEF_DEF_ "BusType" "CAN";
+BA_DEF_DEF_ "GenMsgCycleTime" 10;
+
+BA_ "BusType" "CAN";
+BA_ "VFrameFormat" BO_ 256 0;
+BA_ "VFrameFormat" BO_ 257 0;
+BA_ "VFrameFormat" BO_ 258 0;
+BA_ "VFrameFormat" BO_ 259 0;
+BA_ "VFrameFormat" BO_ 260 0;
+BA_ "VFrameFormat" BO_ 261 0;
+BA_ "VFrameFormat" BO_ 262 0;
+BA_ "VFrameFormat" BO_ 263 0;
+BA_ "GenMsgCycleTime" BO_ 256 10;
+BA_ "GenMsgCycleTime" BO_ 257 10;
+BA_ "GenMsgCycleTime" BO_ 258 10;
+BA_ "GenMsgCycleTime" BO_ 259 10;
+BA_ "GenMsgCycleTime" BO_ 260 10;
+BA_ "GenMsgCycleTime" BO_ 261 10;
+BA_ "GenMsgCycleTime" BO_ 262 10;
+BA_ "GenMsgCycleTime" BO_ 263 10;

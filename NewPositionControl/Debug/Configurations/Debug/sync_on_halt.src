@@ -1,0 +1,902 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for TriCore: C compiler v6.2r2 Build 18041957 SN 53216552"
+	.compiler_invocation	"ctc -f cc14364a --dep-file=Configurations\\Debug\\.sync_on_halt.o.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc36x -D__CPU_TC36X__ --core=tc1.6.2 --fp-model=+float -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\testfiles -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Main_Application -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\OSTasks -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\Communication -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\FrictionBrakeControl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\LinearSensorControl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\Configuration -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\ControlModules -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\Libraries -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\Libraries\\Filter -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\Libraries\\Math -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\Libraries\\MotorDrive -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\Matlab -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\MidSys -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PressureControl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\SolenoidControl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\Subprogram -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\VarManage -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\Communication -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\Communication\\MCMCAN -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\FPT183 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\HAL3930 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TAS2143 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TLE5012 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TLE5012\\tle5012b_reg -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TLE9180 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TLE9180\\TLE9180_reg -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TLF35584 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TLF35584\\tlf35584_reg -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TPIC7218 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TPIC7218\\tpic7218_reg.h -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevInit -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\Interrupts -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\MCU_Monitoring -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\MCU_Peripherals_Init -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\MCU_UCB_Config -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSwTricore1 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSwTricore1\\Main_Application -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSwTricore1\\System_Application -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSwTricore1\\Tricore -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Configurations -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Configurations\\Debug -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Main_Application -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\Communication -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\FrictionBrakeControl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\LinearSensorControl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\PmsmFoc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\PmsmFoc\\Configuration -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\PmsmFoc\\ControlModules -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\PmsmFoc\\Libraries -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\PmsmFoc\\Libraries\\Filter -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\PmsmFoc\\Libraries\\Math -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\PmsmFoc\\Libraries\\MotorDrive -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\PmsmFoc\\Matlab -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\PmsmFoc\\MidSys -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\SolenoidControl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\Subprogram -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\System_Application\\VarManage -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\Communication -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\Communication\\MCMCAN -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\ExtDevDrivers -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\ExtDevDrivers\\FPT183 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\ExtDevDrivers\\HAL3930 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\ExtDevDrivers\\TAS2143 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\ExtDevDrivers\\TLE5012 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\ExtDevDrivers\\TLE9180 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\ExtDevDrivers\\TLF35584 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\ExtDevDrivers\\TPIC7218 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\ExtDevInit -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\Interrupts -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\MCU_Monitoring -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\MCU_Peripherals_Init -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\AppSw\\Tricore\\MCU_UCB_Config -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Configurations -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Configurations\\Debug -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\_Impl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\_Lib -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\_Lib\\DataHandling -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\_Lib\\InternalMux -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\_PinMap -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin\\Asc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin\\Lin -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin\\Spi -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Can -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Can\\Can -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Can\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\Icu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\PwmBc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\TimerWithTrigger -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\TPwm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Convctrl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Convctrl\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Cpu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Cpu\\Irq -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Cpu\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Cpu\\Trap -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Dma -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Dma\\Dma -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Dma\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Dts -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Dts\\Dts -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Dts\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Edsadc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Edsadc\\Edsadc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Edsadc\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Eray -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Eray\\Eray -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Eray\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Evadc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Evadc\\Adc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Evadc\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Fce -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Fce\\Crc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Fce\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Flash -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Flash\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Geth -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Geth\\Eth -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Geth\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gpt12 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gpt12\\IncrEnc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gpt12\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom\\Dtm_PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom\\Pwm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom\\PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Pwm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tim -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tim\\In -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tim\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom\\Dtm_PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom\\Pwm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom\\PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Trig -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Hssl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Hssl\\Hssl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Hssl\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\I2c -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\I2c\\I2c -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\I2c\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Iom -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Iom\\Driver -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Iom\\Iom -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Iom\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Msc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Msc\\Msc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Msc\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Mtu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Mtu\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Pms -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Pms\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Port -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Port\\Io -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Port\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5\\Psi5 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5s -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5s\\Psi5s -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5s\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Qspi -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Qspi\\SpiMaster -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Qspi\\SpiSlave -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Qspi\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Scu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Scu\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Sent -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Sent\\Sent -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Sent\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Smu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Smu\\Smu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Smu\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Src -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Src\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Stm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Stm\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\iLLD\\TC36A\\Tricore\\Stm\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Infra -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Infra\\Platform -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Infra\\Platform\\Tricore -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Infra\\Platform\\Tricore\\Compilers -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Infra\\Ssw -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Infra\\Ssw\\TC36A -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Infra\\Ssw\\TC36A\\Tricore -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Service -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Service\\CpuGeneric -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Service\\CpuGeneric\\If -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Service\\CpuGeneric\\StdIf -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Service\\CpuGeneric\\SysSe -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Service\\CpuGeneric\\SysSe\\Bsp -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Service\\CpuGeneric\\SysSe\\Comm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Service\\CpuGeneric\\SysSe\\General -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Service\\CpuGeneric\\SysSe\\Math -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\Libraries\\Service\\CpuGeneric\\SysSe\\Time -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\PinMapper -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\_Build -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\_Impl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\_Lib -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\_Lib\\DataHandling -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\_Lib\\InternalMux -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\_PinMap -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin\\Asc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin\\Lin -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin\\Spi -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Can -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Can\\Can -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Can\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\Icu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\PwmBc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\TimerWithTrigger -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\TPwm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Convctrl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Convctrl\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Cpu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Cpu\\Irq -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Cpu\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Cpu\\Trap -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Dma -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Dma\\Dma -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Dma\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Dts -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Dts\\Dts -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Dts\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Edsadc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Edsadc\\Edsadc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Edsadc\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Eray -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Eray\\Eray -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Eray\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Evadc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Evadc\\Adc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Evadc\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Fce -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Fce\\Crc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Fce\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Flash -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Flash\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Geth -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Geth\\Eth -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Geth\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gpt12 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gpt12\\IncrEnc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gpt12\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom\\Dtm_PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom\\Pwm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom\\PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Pwm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tim -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tim\\In -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tim\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom\\Dtm_PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom\\Pwm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom\\PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Trig -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Hssl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Hssl\\Hssl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Hssl\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\I2c -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\I2c\\I2c -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\I2c\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Iom -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Iom\\Driver -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Iom\\Iom -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Iom\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Msc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Msc\\Msc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Msc\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Mtu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Mtu\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Pms -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Pms\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Port -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Port\\Io -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Port\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5\\Psi5 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5s -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5s\\Psi5s -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5s\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Qspi -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Qspi\\SpiMaster -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Qspi\\SpiSlave -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Qspi\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Scu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Scu\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Sent -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Sent\\Sent -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Sent\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Smu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Smu\\Smu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Smu\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Src -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Src\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Stm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Stm\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Stm\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Platform -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Platform\\Tricore -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Platform\\Tricore\\Compilers -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Sfr -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Sfr\\TC36A -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Sfr\\TC36A\\_Reg -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Ssw -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Ssw\\TC36A -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Ssw\\TC36A\\Tricore -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\_Utilities -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\If -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\If\\Ccu6If -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\StdIf -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\SysSe -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\SysSe\\Bsp -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\SysSe\\Comm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\SysSe\\General -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\SysSe\\Math -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\SysSe\\Time -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\PinMapper -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Main_Application -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\OSTasks -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\Communication -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\FrictionBrakeControl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\LinearSensorControl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\Configuration -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\ControlModules -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\Libraries -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\Libraries\\Filter -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\Libraries\\Math -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\Libraries\\MotorDrive -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\Matlab -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PmsmFoc\\MidSys -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\PressureControl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\Subprogram -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\System_Application\\VarManage -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\Communication -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\Communication\\MCMCAN -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\FPT183 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\HAL3930 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TAS2143 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TLE5012 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TLE5012\\tle5012b_reg -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TLE9180 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TLE9180\\TLE9180_reg -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TLF35584 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TLF35584\\tlf35584_reg -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TPIC7218 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevDrivers\\TPIC7218\\tpic7218_reg.h -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\ExtDevInit -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\Interrupts -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\MCU_Monitoring -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\MCU_Peripherals_Init -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSw\\Tricore\\MCU_UCB_Config -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSwTricore1 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSwTricore1\\Main_Application -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSwTricore1\\System_Application -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\AppSwTricore1\\Tricore -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Configurations -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Configurations\\Debug -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\_Build -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\_Impl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\_Lib -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\_Lib\\DataHandling -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\_Lib\\InternalMux -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\_PinMap -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin\\Asc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin\\Lin -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin\\Spi -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Asclin\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Can -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Can\\Can -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Can\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\Icu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\PwmBc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\TimerWithTrigger -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Ccu6\\TPwm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Convctrl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Convctrl\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Cpu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Cpu\\Irq -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Cpu\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Cpu\\Trap -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Dma -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Dma\\Dma -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Dma\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Dts -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Dts\\Dts -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Dts\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Edsadc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Edsadc\\Edsadc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Edsadc\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Eray -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Eray\\Eray -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Eray\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Evadc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Evadc\\Adc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Evadc\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Fce -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Fce\\Crc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Fce\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Flash -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Flash\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Geth -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Geth\\Eth -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Geth\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gpt12 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gpt12\\IncrEnc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gpt12\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom\\Dtm_PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom\\Pwm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom\\PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Atom\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Pwm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tim -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tim\\In -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tim\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom\\Dtm_PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom\\Pwm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom\\PwmHl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Tom\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Gtm\\Trig -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Hssl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Hssl\\Hssl -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Hssl\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\I2c -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\I2c\\I2c -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\I2c\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Iom -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Iom\\Driver -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Iom\\Iom -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Iom\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Msc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Msc\\Msc -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Msc\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Mtu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Mtu\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Pms -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Pms\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Port -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Port\\Io -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Port\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5\\Psi5 -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5s -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5s\\Psi5s -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Psi5s\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Qspi -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Qspi\\SpiMaster -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Qspi\\SpiSlave -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Qspi\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Scu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Scu\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Sent -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Sent\\Sent -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Sent\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Smu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Smu\\Smu -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Smu\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Src -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Src\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Stm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Stm\\Std -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\iLLD\\TC36A\\Tricore\\Stm\\Timer -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Platform -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Platform\\Tricore -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Platform\\Tricore\\Compilers -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Sfr -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Sfr\\TC36A -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Sfr\\TC36A\\_Reg -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Ssw -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Ssw\\TC36A -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Infra\\Ssw\\TC36A\\Tricore -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\_Utilities -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\If -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\If\\Ccu6If -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\StdIf -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\SysSe -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\SysSe\\Bsp -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\SysSe\\Comm -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\SysSe\\General -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\SysSe\\Math -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Libraries\\Service\\CpuGeneric\\SysSe\\Time -IE:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\PinMapper -g2 --make-target=Configurations\\Debug\\sync_on_halt.o -t4 --language=-gcc,-volatile,+strings,-kanji --default-near-size=8 -O2 --default-a1-size=0 --default-a0-size=0 --source --align=0 --compact-max-size=200 --switch=auto --error-limit=42 -o Configurations\\Debug\\sync_on_halt.src ..\\Configurations\\Debug\\sync_on_halt.c"
+	.compiler_name		"ctc"
+	;source	'..\\Configurations\\Debug\\sync_on_halt.c'
+
+	
+$TC162
+	
+
+; ..\Configurations\Debug\sync_on_halt.c	     1  /**************************************************************************
+; ..\Configurations\Debug\sync_on_halt.c	     2  **                                                                        *
+; ..\Configurations\Debug\sync_on_halt.c	     3  **  FILE        :  sync_on_halt.c                                         *
+; ..\Configurations\Debug\sync_on_halt.c	     4  **                                                                        *
+; ..\Configurations\Debug\sync_on_halt.c	     5  **  DESCRIPTION :                                                         *
+; ..\Configurations\Debug\sync_on_halt.c	     6  **      Derivative-specific code that is run, every time the target       *
+; ..\Configurations\Debug\sync_on_halt.c	     7  **      halts, to synchronize the target and the debugger.                *
+; ..\Configurations\Debug\sync_on_halt.c	     8  **                                                                        *
+; ..\Configurations\Debug\sync_on_halt.c	     9  **      This code is linked in by default. At the risk of debugging       *
+; ..\Configurations\Debug\sync_on_halt.c	    10  **      problems resulting from e.g. cache incoherence, it can be         *
+; ..\Configurations\Debug\sync_on_halt.c	    11  **      left out by right-clicking on the file in the C/C++ Projects      *
+; ..\Configurations\Debug\sync_on_halt.c	    12  **      view and selecting "Exclude from build...".                       *
+; ..\Configurations\Debug\sync_on_halt.c	    13  **                                                                        *
+; ..\Configurations\Debug\sync_on_halt.c	    14  **      If a user-defined TriCore processor is being used, this file      *
+; ..\Configurations\Debug\sync_on_halt.c	    15  **      may have to be adapted.                                           *
+; ..\Configurations\Debug\sync_on_halt.c	    16  **                                                                        *
+; ..\Configurations\Debug\sync_on_halt.c	    17  **  Copyright 1996-2019 TASKING BV                                        *
+; ..\Configurations\Debug\sync_on_halt.c	    18  **  This file is licensed under the terms of the                          *
+; ..\Configurations\Debug\sync_on_halt.c	    19  **  Boost Software License - Version 1.0 - August 17th, 2003              *
+; ..\Configurations\Debug\sync_on_halt.c	    20  **                                                                        *
+; ..\Configurations\Debug\sync_on_halt.c	    21  **************************************************************************/
+; ..\Configurations\Debug\sync_on_halt.c	    22  
+; ..\Configurations\Debug\sync_on_halt.c	    23  /************************************************************************************************************************
+; ..\Configurations\Debug\sync_on_halt.c	    24  **                                                                                                                      *
+; ..\Configurations\Debug\sync_on_halt.c	    25  ** Boost Software License - Version 1.0 - August 17th, 2003.                                                            *
+; ..\Configurations\Debug\sync_on_halt.c	    26  **                                                                                                                      *
+; ..\Configurations\Debug\sync_on_halt.c	    27  ** Permission is hereby granted, free of charge, to any person or organization obtaining a copy of the software and     *
+; ..\Configurations\Debug\sync_on_halt.c	    28  ** accompanying documentation covered by this license (the "Software") to use, reproduce, display, distribute, execute, *
+; ..\Configurations\Debug\sync_on_halt.c	    29  ** and transmit the Software, and to prepare derivative works of the Software, and to permit third-parties to whom the  *
+; ..\Configurations\Debug\sync_on_halt.c	    30  ** Software is furnished to do so, all subject to the following:                                                        *
+; ..\Configurations\Debug\sync_on_halt.c	    31  **                                                                                                                      *
+; ..\Configurations\Debug\sync_on_halt.c	    32  ** The copyright notices in the Software and this entire statement, including the above license grant, this restriction *
+; ..\Configurations\Debug\sync_on_halt.c	    33  ** and the following disclaimer, must be included in all copies of the Software, in whole or in part, and all           *
+; ..\Configurations\Debug\sync_on_halt.c	    34  ** derivative works of the Software, unless such copies or derivative works are solely in the form of                   *
+; ..\Configurations\Debug\sync_on_halt.c	    35  ** machine-executable object code generated by a source language processor.                                             *
+; ..\Configurations\Debug\sync_on_halt.c	    36  **                                                                                                                      *
+; ..\Configurations\Debug\sync_on_halt.c	    37  ** THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE *
+; ..\Configurations\Debug\sync_on_halt.c	    38  ** WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE   *
+; ..\Configurations\Debug\sync_on_halt.c	    39  ** COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN       *
+; ..\Configurations\Debug\sync_on_halt.c	    40  ** CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS    *
+; ..\Configurations\Debug\sync_on_halt.c	    41  ** IN THE SOFTWARE.                                                                                                     *
+; ..\Configurations\Debug\sync_on_halt.c	    42  **                                                                                                                      *
+; ..\Configurations\Debug\sync_on_halt.c	    43  ************************************************************************************************************************/
+; ..\Configurations\Debug\sync_on_halt.c	    44  #if __TASKING__ == 1
+; ..\Configurations\Debug\sync_on_halt.c	    45  #include <stddef.h>
+; ..\Configurations\Debug\sync_on_halt.c	    46  
+; ..\Configurations\Debug\sync_on_halt.c	    47  #pragma nomisrac
+; ..\Configurations\Debug\sync_on_halt.c	    48  
+; ..\Configurations\Debug\sync_on_halt.c	    49  /* Code compaction, for example, must be avoided because this creates
+; ..\Configurations\Debug\sync_on_halt.c	    50   * function calls and the CSA chain may not be initialized yet when
+; ..\Configurations\Debug\sync_on_halt.c	    51   * this is run.
+; ..\Configurations\Debug\sync_on_halt.c	    52   *
+; ..\Configurations\Debug\sync_on_halt.c	    53   * Inlining must be avoided because it could make the label
+; ..\Configurations\Debug\sync_on_halt.c	    54   * _sync_on_halt_end disappear. */
+; ..\Configurations\Debug\sync_on_halt.c	    55  #pragma optimize acefgIklmNopRsuvwy
+; ..\Configurations\Debug\sync_on_halt.c	    56  
+; ..\Configurations\Debug\sync_on_halt.c	    57  /* Because this code is not part of the application program as such,
+; ..\Configurations\Debug\sync_on_halt.c	    58   * it makes no sense to profile it or runtime error check */
+; ..\Configurations\Debug\sync_on_halt.c	    59  #pragma profiling off
+; ..\Configurations\Debug\sync_on_halt.c	    60  #pragma runtime BCM
+; ..\Configurations\Debug\sync_on_halt.c	    61  
+; ..\Configurations\Debug\sync_on_halt.c	    62  /* This explicit inclusion is used because the file may be compiled
+; ..\Configurations\Debug\sync_on_halt.c	    63   * without SFR inclusion */
+; ..\Configurations\Debug\sync_on_halt.c	    64  #include __SFRFILE__(__CPU__)
+; ..\Configurations\Debug\sync_on_halt.c	    65  
+; ..\Configurations\Debug\sync_on_halt.c	    66  /* As above, but for the assembler. */
+; ..\Configurations\Debug\sync_on_halt.c	    67  #define _SYNC_ON_HALT_STRINGIFY1(x) _SYNC_ON_HALT_STRINGIFY2(x)
+; ..\Configurations\Debug\sync_on_halt.c	    68  #define _SYNC_ON_HALT_STRINGIFY2(y) #y
+; ..\Configurations\Debug\sync_on_halt.c	    69  
+; ..\Configurations\Debug\sync_on_halt.c	    70  __asm(".include <sfr/reg" _SYNC_ON_HALT_STRINGIFY1(__CPU__) ".def>");
+	.include <sfr/regtc36x.def>
+	.sdecl	'.text.sync_on_halt._sync_on_halt_end',code,cluster('_sync_on_halt_end')
+	.sect	'.text.sync_on_halt._sync_on_halt_end'
+	.align	2
+	
+	.global	_sync_on_halt_end
+
+; ..\Configurations\Debug\sync_on_halt.c	    71  
+; ..\Configurations\Debug\sync_on_halt.c	    72  #if        defined(_REGTC27X_H) || defined(_REGTC27XB_H)        \ 
+; ..\Configurations\Debug\sync_on_halt.c	    73          || defined(_REGTC27XC_H) || defined(_REGTC27XD_H)       \ 
+; ..\Configurations\Debug\sync_on_halt.c	    74          || defined(_REGTC26X_H) || defined(_REGTC26XB_H)        \ 
+; ..\Configurations\Debug\sync_on_halt.c	    75          || defined(_REGTC29X_H) || defined(_REGTC29XB_H)        \ 
+; ..\Configurations\Debug\sync_on_halt.c	    76          || defined(_REGTC21X_H) || defined(_REGTC22X_H)         \ 
+; ..\Configurations\Debug\sync_on_halt.c	    77          || defined(_REGTC23X_H) || defined(_REGTC23X_ADAS_H)    \ 
+; ..\Configurations\Debug\sync_on_halt.c	    78          || defined(_REGTC32X_H) || defined(_REGTC33X_H)         \ 
+; ..\Configurations\Debug\sync_on_halt.c	    79          || defined(_REGTC35X_H) || defined(_REGTC36X_H)         \ 
+; ..\Configurations\Debug\sync_on_halt.c	    80          || defined(_REGTC37X_H) || defined(_REGTC38X_H)         \ 
+; ..\Configurations\Debug\sync_on_halt.c	    81          || defined(_REGTC39X_H) || defined(_REGTC39XB_H)
+; ..\Configurations\Debug\sync_on_halt.c	    82  #if defined(__NO_VTC)
+; ..\Configurations\Debug\sync_on_halt.c	    83  #define __CLONE
+; ..\Configurations\Debug\sync_on_halt.c	    84  #else
+; ..\Configurations\Debug\sync_on_halt.c	    85  #define __CLONE __clone
+; ..\Configurations\Debug\sync_on_halt.c	    86  #endif
+; ..\Configurations\Debug\sync_on_halt.c	    87  #define __DSPR_SYNC_ON_HALT_LCX __at(0xd0003f80)
+; ..\Configurations\Debug\sync_on_halt.c	    88  #define __DSPR_SYNC_ON_HALT_UCX __at(0xd0003fc0)
+; ..\Configurations\Debug\sync_on_halt.c	    89  #else
+; ..\Configurations\Debug\sync_on_halt.c	    90  #define __CLONE
+; ..\Configurations\Debug\sync_on_halt.c	    91  #define __DSPR_SYNC_ON_HALT_LCX
+; ..\Configurations\Debug\sync_on_halt.c	    92  #define __DSPR_SYNC_ON_HALT_UCX
+; ..\Configurations\Debug\sync_on_halt.c	    93  #endif
+; ..\Configurations\Debug\sync_on_halt.c	    94  unsigned int __near __CLONE __align(64) _sync_on_halt_lcx[16] __DSPR_SYNC_ON_HALT_LCX;
+; ..\Configurations\Debug\sync_on_halt.c	    95  unsigned int __near __CLONE __align(64) _sync_on_halt_ucx[16] __DSPR_SYNC_ON_HALT_UCX;
+; ..\Configurations\Debug\sync_on_halt.c	    96  
+; ..\Configurations\Debug\sync_on_halt.c	    97  /* This function should never be called by the target application itself. */
+; ..\Configurations\Debug\sync_on_halt.c	    98  extern void _sync_on_halt_end(void)
+; Function _sync_on_halt_end
+.L7:
+_sync_on_halt_end:	.type	func
+
+; ..\Configurations\Debug\sync_on_halt.c	    99  {
+; ..\Configurations\Debug\sync_on_halt.c	   100          __nop();
+	nop
+.L45:
+
+; ..\Configurations\Debug\sync_on_halt.c	   101          __debug();
+	debug
+.L46:
+
+; ..\Configurations\Debug\sync_on_halt.c	   102  }
+	ret
+.L28:
+	
+___sync_on_halt_end_function_end:
+	.size	_sync_on_halt_end,___sync_on_halt_end_function_end-_sync_on_halt_end
+.L18:
+	; End of function
+	
+	.sdecl	'.text.sync_on_halt._sync_on_halt',code,cluster('_sync_on_halt'),protect
+	.sect	'.text.sync_on_halt._sync_on_halt'
+	.align	2
+	
+	.global	_sync_on_halt
+
+; ..\Configurations\Debug\sync_on_halt.c	   103  
+; ..\Configurations\Debug\sync_on_halt.c	   104  /* This function should never be called by the target application itself.
+; ..\Configurations\Debug\sync_on_halt.c	   105   * __protect__ is needed to prevent this from being eliminated through
+; ..\Configurations\Debug\sync_on_halt.c	   106   * unreferenced section removal. */
+; ..\Configurations\Debug\sync_on_halt.c	   107  extern void __protect__ _sync_on_halt(void)
+; Function _sync_on_halt
+.L9:
+_sync_on_halt:	.type	func
+
+; ..\Configurations\Debug\sync_on_halt.c	   108  {
+; ..\Configurations\Debug\sync_on_halt.c	   109  #if        defined(_REGTC1762_H) || defined(_REGTC1764_H) || defined(_REGTC1766_H) || defined(_REGTC1766B_H)    \ 
+; ..\Configurations\Debug\sync_on_halt.c	   110          || defined(_REGTC1792_H) || defined(_REGTC1796_H) || defined(_REGTC1796B_H)                             \ 
+; ..\Configurations\Debug\sync_on_halt.c	   111          || defined(_REGTC1164_H) || defined(_REGTC1166_H)                                                       \ 
+; ..\Configurations\Debug\sync_on_halt.c	   112  
+; ..\Configurations\Debug\sync_on_halt.c	   113  /* Device has no data cache. */
+; ..\Configurations\Debug\sync_on_halt.c	   114  
+; ..\Configurations\Debug\sync_on_halt.c	   115  #elif      defined(_REGTC1130_H)
+; ..\Configurations\Debug\sync_on_halt.c	   116  #  define _EBU 8
+; ..\Configurations\Debug\sync_on_halt.c	   117  
+; ..\Configurations\Debug\sync_on_halt.c	   118  #  define _DCACHE_0_ADDRESS     0xc0000000U
+; ..\Configurations\Debug\sync_on_halt.c	   119  #  define _DCACHE_0_SIZE        64              /* In kBytes. */
+; ..\Configurations\Debug\sync_on_halt.c	   120  
+; ..\Configurations\Debug\sync_on_halt.c	   121  #elif      defined(_REGTC1167_H) || defined(_REGTC1197_H)                               \ 
+; ..\Configurations\Debug\sync_on_halt.c	   122          || defined(_REGTC1724_H) || defined(_REGTC1728_H)                               \ 
+; ..\Configurations\Debug\sync_on_halt.c	   123          || defined(_REGTC1184_H) || defined(_REGTC1784_H)                               \ 
+; ..\Configurations\Debug\sync_on_halt.c	   124          || defined(_REGTC1767_H) || defined(_REGTC1768_H) || defined(_REGTC1797_H)      \ 
+; ..\Configurations\Debug\sync_on_halt.c	   125          || defined(_REGTC1782_H) || defined(_REGTC1783_H) || defined(_REGTC1746_H)      \ 
+; ..\Configurations\Debug\sync_on_halt.c	   126          || defined(_REGTC1337_H) || defined(_REGTC1367_H) || defined(_REGTC1387_H)
+; ..\Configurations\Debug\sync_on_halt.c	   127  #  if !defined(__CORE_TC131__)
+; ..\Configurations\Debug\sync_on_halt.c	   128  #    error Internal inconsistency.
+; ..\Configurations\Debug\sync_on_halt.c	   129  #  endif
+; ..\Configurations\Debug\sync_on_halt.c	   130  
+; ..\Configurations\Debug\sync_on_halt.c	   131  #  define _DCACHE_LINES         256
+; ..\Configurations\Debug\sync_on_halt.c	   132  #  define _DCACHE_WAYS          2
+; ..\Configurations\Debug\sync_on_halt.c	   133  #  define _DCACHE_LINE_INDEX    4
+; ..\Configurations\Debug\sync_on_halt.c	   134  
+; ..\Configurations\Debug\sync_on_halt.c	   135  #  define _DCACHE_OFFSET        0x80000000U
+; ..\Configurations\Debug\sync_on_halt.c	   136  
+; ..\Configurations\Debug\sync_on_halt.c	   137  
+; ..\Configurations\Debug\sync_on_halt.c	   138  #elif defined(_REGTC1736_H) || defined(_REGTC21X_H) || defined(_REGTC22X_H) || defined(_REGTC23X_H) || defined(_REGTC23X_ADAS_H)
+; ..\Configurations\Debug\sync_on_halt.c	   139  
+; ..\Configurations\Debug\sync_on_halt.c	   140  /* Device has no data cache, but does have a Data Line or Read Buffer (DLB or DRB). We need
+; ..\Configurations\Debug\sync_on_halt.c	   141   * to execute CACHEI.WI at least once. */
+; ..\Configurations\Debug\sync_on_halt.c	   142  
+; ..\Configurations\Debug\sync_on_halt.c	   143  #  if !defined(__CORE_TC131__) && !defined(__CORE_TC16X__) && !defined(__CORE_TC162__)
+; ..\Configurations\Debug\sync_on_halt.c	   144  #    error Internal inconsistency.
+; ..\Configurations\Debug\sync_on_halt.c	   145  #  endif
+; ..\Configurations\Debug\sync_on_halt.c	   146  
+; ..\Configurations\Debug\sync_on_halt.c	   147  #  define _DCACHE_LINES         1
+; ..\Configurations\Debug\sync_on_halt.c	   148  #  define _DCACHE_WAYS          1
+; ..\Configurations\Debug\sync_on_halt.c	   149  #  ifdef _REGTC1736_H
+; ..\Configurations\Debug\sync_on_halt.c	   150  #   define _DCACHE_LINE_INDEX   4
+; ..\Configurations\Debug\sync_on_halt.c	   151  #  else
+; ..\Configurations\Debug\sync_on_halt.c	   152  #   define _DCACHE_LINE_INDEX   5
+; ..\Configurations\Debug\sync_on_halt.c	   153  #  endif
+; ..\Configurations\Debug\sync_on_halt.c	   154  
+; ..\Configurations\Debug\sync_on_halt.c	   155  #  define _DCACHE_OFFSET        0x80000000U
+; ..\Configurations\Debug\sync_on_halt.c	   156  
+; ..\Configurations\Debug\sync_on_halt.c	   157  #elif defined(_REGTC1798_H) || defined(_REGTC1748_H) || defined(_REGTC1791_H) || defined(_REGTC1793_H)
+; ..\Configurations\Debug\sync_on_halt.c	   158  
+; ..\Configurations\Debug\sync_on_halt.c	   159  #  ifndef __CORE_TC16__
+; ..\Configurations\Debug\sync_on_halt.c	   160  #    error Internal inconsistency.
+; ..\Configurations\Debug\sync_on_halt.c	   161  #  endif
+; ..\Configurations\Debug\sync_on_halt.c	   162  
+; ..\Configurations\Debug\sync_on_halt.c	   163  #  define _DCACHE_LINES         128
+; ..\Configurations\Debug\sync_on_halt.c	   164  #  define _DCACHE_WAYS          4
+; ..\Configurations\Debug\sync_on_halt.c	   165  #  define _DCACHE_LINE_INDEX    5
+; ..\Configurations\Debug\sync_on_halt.c	   166  
+; ..\Configurations\Debug\sync_on_halt.c	   167  #  define _DCACHE_OFFSET        0x80000000U
+; ..\Configurations\Debug\sync_on_halt.c	   168  
+; ..\Configurations\Debug\sync_on_halt.c	   169  #elif      defined(_REGTC27X_H) || defined(_REGTC27XB_H) || defined(_REGTC27XC_H) || defined(_REGTC27XD_H)
+; ..\Configurations\Debug\sync_on_halt.c	   170  #  if !defined(__CORE_TC16X__) && !defined(__CORE_TC162__)
+; ..\Configurations\Debug\sync_on_halt.c	   171  #    error Internal inconsistency.
+; ..\Configurations\Debug\sync_on_halt.c	   172  #  endif
+; ..\Configurations\Debug\sync_on_halt.c	   173  
+; ..\Configurations\Debug\sync_on_halt.c	   174  /* Cache way number occupies bits 0 and 1, index number occupies bits 5...10. */
+; ..\Configurations\Debug\sync_on_halt.c	   175  #  define _DCACHE_LINES         64
+; ..\Configurations\Debug\sync_on_halt.c	   176  #  define _DCACHE_WAYS          4
+; ..\Configurations\Debug\sync_on_halt.c	   177  #  define _DCACHE_LINE_INDEX    5
+; ..\Configurations\Debug\sync_on_halt.c	   178  
+; ..\Configurations\Debug\sync_on_halt.c	   179  #  define _DCACHE_OFFSET        0x80000000U
+; ..\Configurations\Debug\sync_on_halt.c	   180  
+; ..\Configurations\Debug\sync_on_halt.c	   181  #elif      defined(_REGTC26X_H) || defined(_REGTC26XB_H)        \ 
+; ..\Configurations\Debug\sync_on_halt.c	   182          || defined(_REGTC29X_H) || defined(_REGTC29XB_H)        \ 
+; ..\Configurations\Debug\sync_on_halt.c	   183          || defined(_REGTC32X_H) || defined(_REGTC33X_H)         \ 
+; ..\Configurations\Debug\sync_on_halt.c	   184          || defined(_REGTC35X_H) || defined(_REGTC36X_H)         \ 
+; ..\Configurations\Debug\sync_on_halt.c	   185          || defined(_REGTC37X_H) || defined(_REGTC38X_H)         \ 
+; ..\Configurations\Debug\sync_on_halt.c	   186          || defined(_REGTC39X_H) || defined(_REGTC39XB_H)
+; ..\Configurations\Debug\sync_on_halt.c	   187  #  if !defined(__CORE_TC16X__) && !defined(__CORE_TC162__)
+; ..\Configurations\Debug\sync_on_halt.c	   188  #    error Internal inconsistency.
+; ..\Configurations\Debug\sync_on_halt.c	   189  #  endif
+; ..\Configurations\Debug\sync_on_halt.c	   190  
+; ..\Configurations\Debug\sync_on_halt.c	   191  /* Cache way number occupies bit 0, index number occupies bits 5...11. */
+; ..\Configurations\Debug\sync_on_halt.c	   192  #  define _DCACHE_LINES         128
+; ..\Configurations\Debug\sync_on_halt.c	   193  #  define _DCACHE_WAYS          2
+; ..\Configurations\Debug\sync_on_halt.c	   194  #  define _DCACHE_LINE_INDEX    5
+; ..\Configurations\Debug\sync_on_halt.c	   195  
+; ..\Configurations\Debug\sync_on_halt.c	   196  #  define _DCACHE_OFFSET        0x80000000U
+; ..\Configurations\Debug\sync_on_halt.c	   197  
+; ..\Configurations\Debug\sync_on_halt.c	   198  #else
+; ..\Configurations\Debug\sync_on_halt.c	   199  #  error Unknown device. For user-defined devices, this code may have to be adapted.
+; ..\Configurations\Debug\sync_on_halt.c	   200  #endif
+; ..\Configurations\Debug\sync_on_halt.c	   201  
+; ..\Configurations\Debug\sync_on_halt.c	   202  
+; ..\Configurations\Debug\sync_on_halt.c	   203  #ifdef _DCACHE_LINES
+; ..\Configurations\Debug\sync_on_halt.c	   204          unsigned char *         line_addr;
+; ..\Configurations\Debug\sync_on_halt.c	   205          unsigned int            line_index;
+; ..\Configurations\Debug\sync_on_halt.c	   206          unsigned int            way_index;
+; ..\Configurations\Debug\sync_on_halt.c	   207  #endif
+; ..\Configurations\Debug\sync_on_halt.c	   208  
+; ..\Configurations\Debug\sync_on_halt.c	   209  #ifdef _EBU
+; ..\Configurations\Debug\sync_on_halt.c	   210          EBU_ADDRSEL0_type *     ebu_addrselx;
+; ..\Configurations\Debug\sync_on_halt.c	   211          ptrdiff_t               ebu_addrsel_delta;
+; ..\Configurations\Debug\sync_on_halt.c	   212          int                     region_index;
+; ..\Configurations\Debug\sync_on_halt.c	   213          unsigned int            region_addr_u;
+; ..\Configurations\Debug\sync_on_halt.c	   214  #endif
+; ..\Configurations\Debug\sync_on_halt.c	   215  
+; ..\Configurations\Debug\sync_on_halt.c	   216  #if defined(_EBU) || defined(_DCACHE_0_ADDRESS)
+; ..\Configurations\Debug\sync_on_halt.c	   217          unsigned char *         line_addr;
+; ..\Configurations\Debug\sync_on_halt.c	   218          unsigned int            line_count;
+; ..\Configurations\Debug\sync_on_halt.c	   219          unsigned int            line_index;
+; ..\Configurations\Debug\sync_on_halt.c	   220  #endif
+; ..\Configurations\Debug\sync_on_halt.c	   221  
+; ..\Configurations\Debug\sync_on_halt.c	   222  
+; ..\Configurations\Debug\sync_on_halt.c	   223          /* Determine number of EBU regions. (Note that at the time of this writing at
+; ..\Configurations\Debug\sync_on_halt.c	   224           * least it was not actually possible for there to be 5 or 6, only 4 or 7.) */
+; ..\Configurations\Debug\sync_on_halt.c	   225  #ifndef _EBU
+; ..\Configurations\Debug\sync_on_halt.c	   226     /* (Nothing.) */
+; ..\Configurations\Debug\sync_on_halt.c	   227  #elif defined(EBU_ADDRSEL7) || !defined(EBU_ADDRSEL3)
+; ..\Configurations\Debug\sync_on_halt.c	   228  #  error Unexpected number of EBU_ADDRSELx registers.
+; ..\Configurations\Debug\sync_on_halt.c	   229  #elif defined(EBU_ADDRSEL6)
+; ..\Configurations\Debug\sync_on_halt.c	   230  #  define _EBU_REGION_COUNT 7
+; ..\Configurations\Debug\sync_on_halt.c	   231  #elif defined(EBU_ADDRSEL5)
+; ..\Configurations\Debug\sync_on_halt.c	   232  #  define _EBU_REGION_COUNT 6
+; ..\Configurations\Debug\sync_on_halt.c	   233  #elif defined(EBU_ADDRSEL4)
+; ..\Configurations\Debug\sync_on_halt.c	   234  #  define _EBU_REGION_COUNT 5
+; ..\Configurations\Debug\sync_on_halt.c	   235  #else
+; ..\Configurations\Debug\sync_on_halt.c	   236  #  define _EBU_REGION_COUNT 4
+; ..\Configurations\Debug\sync_on_halt.c	   237  #endif
+; ..\Configurations\Debug\sync_on_halt.c	   238  
+; ..\Configurations\Debug\sync_on_halt.c	   239          /* ***************************************************************************************
+; ..\Configurations\Debug\sync_on_halt.c	   240           * Save PSW and (most of) the address and data registers. (Not all of these will actually
+; ..\Configurations\Debug\sync_on_halt.c	   241           * be used, but that is up to the compiler and cannot be predicted reliably.)
+; ..\Configurations\Debug\sync_on_halt.c	   242           *
+; ..\Configurations\Debug\sync_on_halt.c	   243           * Note that PSW must be saved because of the switch to supervisor mode below, but also
+; ..\Configurations\Debug\sync_on_halt.c	   244           * because the remainder of the code may change the flags.
+; ..\Configurations\Debug\sync_on_halt.c	   245           *
+; ..\Configurations\Debug\sync_on_halt.c	   246           * The st*cx instructions do not affect the CSA list and do not require it to be properly
+; ..\Configurations\Debug\sync_on_halt.c	   247           * initialized (which it might not be at this point). */
+; ..\Configurations\Debug\sync_on_halt.c	   248          __asm("stlcx _sync_on_halt_lcx");
+	stlcx _sync_on_halt_lcx
+.L51:
+
+; ..\Configurations\Debug\sync_on_halt.c	   249          __asm("stucx _sync_on_halt_ucx");
+	stucx _sync_on_halt_ucx
+.L52:
+
+; ..\Configurations\Debug\sync_on_halt.c	   250  
+; ..\Configurations\Debug\sync_on_halt.c	   251          /* Set PSW.IO to 2 (supervisor mode). This is needed for certain operations
+; ..\Configurations\Debug\sync_on_halt.c	   252           * performed below. */
+; ..\Configurations\Debug\sync_on_halt.c	   253          __mtcr(PSW, (int) (((unsigned int) __mfcr(PSW) & 0xfffff3ffU) | 0x800U));
+	mfcr	d15,#65028
+.L53:
+	insert	d15,d15,#2,#10,#2
+.L54:
+	mtcr	#65028,d15
+	isync
+.L55:
+
+; ..\Configurations\Debug\sync_on_halt.c	   254  
+; ..\Configurations\Debug\sync_on_halt.c	   255          /* ***************************************************************
+; ..\Configurations\Debug\sync_on_halt.c	   256           * Initiate flushing of instruction cache. (Waiting for it to
+; ..\Configurations\Debug\sync_on_halt.c	   257           * complete is done later, i.e. in parallel with the data
+; ..\Configurations\Debug\sync_on_halt.c	   258           * cache flushing.)
+; ..\Configurations\Debug\sync_on_halt.c	   259           */
+; ..\Configurations\Debug\sync_on_halt.c	   260  #if        defined(_REGTC1130_H)        \ 
+; ..\Configurations\Debug\sync_on_halt.c	   261          || defined(_REGTC1762_H) || defined(_REGTC1764_H)                               \ 
+; ..\Configurations\Debug\sync_on_halt.c	   262          || defined(_REGTC1766_H) || defined(_REGTC1766B_H)                              \ 
+; ..\Configurations\Debug\sync_on_halt.c	   263          || defined(_REGTC1164_H) || defined(_REGTC1166_H)                               \ 
+; ..\Configurations\Debug\sync_on_halt.c	   264          || defined(_REGTC1792_H) || defined(_REGTC1796_H) || defined(_REGTC1796B_H)
+; ..\Configurations\Debug\sync_on_halt.c	   265  
+; ..\Configurations\Debug\sync_on_halt.c	   266  /* Instruction cache flushing not supported for these devices. */
+; ..\Configurations\Debug\sync_on_halt.c	   267  
+; ..\Configurations\Debug\sync_on_halt.c	   268  #elif      defined(_REGTC1167_H) || defined(_REGTC1197_H)                               \ 
+; ..\Configurations\Debug\sync_on_halt.c	   269          || defined(_REGTC1724_H) || defined(_REGTC1728_H) || defined(_REGTC1736_H)      \ 
+; ..\Configurations\Debug\sync_on_halt.c	   270          || defined(_REGTC1184_H) || defined(_REGTC1784_H)                               \ 
+; ..\Configurations\Debug\sync_on_halt.c	   271          || defined(_REGTC1767_H) || defined(_REGTC1768_H) || defined(_REGTC1797_H)      \ 
+; ..\Configurations\Debug\sync_on_halt.c	   272          || defined(_REGTC1782_H) || defined(_REGTC1783_H) || defined(_REGTC1746_H)      \ 
+; ..\Configurations\Debug\sync_on_halt.c	   273          || defined(_REGTC1337_H) || defined(_REGTC1367_H) || defined(_REGTC1387_H)
+; ..\Configurations\Debug\sync_on_halt.c	   274  
+; ..\Configurations\Debug\sync_on_halt.c	   275  #  define _ICACHE_BIT0  PMI_CON1.B.PCINV
+; ..\Configurations\Debug\sync_on_halt.c	   276  #  define _ICACHE_BIT1  PMI_CON1.B.PBINV
+; ..\Configurations\Debug\sync_on_halt.c	   277  
+; ..\Configurations\Debug\sync_on_halt.c	   278  #elif      defined(_REGTC1798_H) || defined(_REGTC1748_H) || defined(_REGTC1791_H) || defined(_REGTC1793_H)     \ 
+; ..\Configurations\Debug\sync_on_halt.c	   279          || defined(_REGTC21X_H)  || defined(_REGTC22X_H)  || defined(_REGTC23X_H)  || defined(_REGTC23X_ADAS_H) \ 
+; ..\Configurations\Debug\sync_on_halt.c	   280          || defined(_REGTC27X_H)  || defined(_REGTC27XB_H) || defined(_REGTC27XC_H) || defined(_REGTC27XD_H) \ 
+; ..\Configurations\Debug\sync_on_halt.c	   281          || defined(_REGTC26X_H)  || defined(_REGTC26XB_H) || defined(_REGTC29X_H)  || defined(_REGTC29XB_H) \ 
+; ..\Configurations\Debug\sync_on_halt.c	   282          || defined(_REGTC32X_H)  || defined(_REGTC33X_H)  || defined(_REGTC35X_H) || defined(_REGTC36X_H)   \ 
+; ..\Configurations\Debug\sync_on_halt.c	   283          || defined(_REGTC37X_H)  || defined(_REGTC38X_H)  || defined(_REGTC39X_H) || defined(_REGTC39XB_H)
+; ..\Configurations\Debug\sync_on_halt.c	   284  
+; ..\Configurations\Debug\sync_on_halt.c	   285  #  define _ICACHE_BIT0_W(bit_val) \ 
+; ..\Configurations\Debug\sync_on_halt.c	   286          __mtcr(PCON1, (int) (((unsigned int) __mfcr(PCON1) & 0xfffffffeU) | (bit_val ? 1 : 0)))
+; ..\Configurations\Debug\sync_on_halt.c	   287  #  define _ICACHE_BIT1_W(bit_val) \ 
+; ..\Configurations\Debug\sync_on_halt.c	   288          __mtcr(PCON1, (int) (((unsigned int) __mfcr(PCON1) & 0xfffffffdU) | (bit_val ? 2 : 0)))
+; ..\Configurations\Debug\sync_on_halt.c	   289  
+; ..\Configurations\Debug\sync_on_halt.c	   290  #  define _ICACHE_BIT0_R \ 
+; ..\Configurations\Debug\sync_on_halt.c	   291          (((unsigned int) __mfcr(PCON1) & 0x1U)!=0U)
+; ..\Configurations\Debug\sync_on_halt.c	   292  #  define _ICACHE_BIT1_R \ 
+; ..\Configurations\Debug\sync_on_halt.c	   293          (((unsigned int) __mfcr(PCON1) & 0x2U)!=0U)
+; ..\Configurations\Debug\sync_on_halt.c	   294  
+; ..\Configurations\Debug\sync_on_halt.c	   295  #else
+; ..\Configurations\Debug\sync_on_halt.c	   296  #  error Unknown device.
+; ..\Configurations\Debug\sync_on_halt.c	   297  #endif
+; ..\Configurations\Debug\sync_on_halt.c	   298  
+; ..\Configurations\Debug\sync_on_halt.c	   299  
+; ..\Configurations\Debug\sync_on_halt.c	   300  #ifdef _ICACHE_BIT0
+; ..\Configurations\Debug\sync_on_halt.c	   301          _ICACHE_BIT0 = 1;
+; ..\Configurations\Debug\sync_on_halt.c	   302          _ICACHE_BIT1 = 1;
+; ..\Configurations\Debug\sync_on_halt.c	   303  #endif
+; ..\Configurations\Debug\sync_on_halt.c	   304  
+; ..\Configurations\Debug\sync_on_halt.c	   305  #ifdef _ICACHE_BIT0_W
+; ..\Configurations\Debug\sync_on_halt.c	   306          _ICACHE_BIT0_W(1);
+	mfcr	d15,#37380
+	or	d15,#1
+	mtcr	#37380,d15
+	isync
+.L56:
+
+; ..\Configurations\Debug\sync_on_halt.c	   307          _ICACHE_BIT1_W(1);
+	mfcr	d15,#37380
+	or	d15,#2
+	mtcr	#37380,d15
+	isync
+.L57:
+
+; ..\Configurations\Debug\sync_on_halt.c	   308  #endif
+; ..\Configurations\Debug\sync_on_halt.c	   309  
+; ..\Configurations\Debug\sync_on_halt.c	   310          /* **********************************************************
+; ..\Configurations\Debug\sync_on_halt.c	   311           * Flush data cache. This will also flush the data line
+; ..\Configurations\Debug\sync_on_halt.c	   312           * buffer, if there is one. */
+; ..\Configurations\Debug\sync_on_halt.c	   313  
+; ..\Configurations\Debug\sync_on_halt.c	   314  #ifdef _EBU
+; ..\Configurations\Debug\sync_on_halt.c	   315          ebu_addrselx = &EBU_ADDRSEL0;
+; ..\Configurations\Debug\sync_on_halt.c	   316  
+; ..\Configurations\Debug\sync_on_halt.c	   317          ebu_addrsel_delta = ((EBU_ADDRSEL0_type *) &EBU_ADDRSEL1) - &EBU_ADDRSEL0;
+; ..\Configurations\Debug\sync_on_halt.c	   318  
+; ..\Configurations\Debug\sync_on_halt.c	   319          for (   region_index = 0; region_index < _EBU_REGION_COUNT;
+; ..\Configurations\Debug\sync_on_halt.c	   320                  region_index++, ebu_addrselx += ebu_addrsel_delta       )
+; ..\Configurations\Debug\sync_on_halt.c	   321          {
+; ..\Configurations\Debug\sync_on_halt.c	   322                  if (!ebu_addrselx->B.REGENAB)
+; ..\Configurations\Debug\sync_on_halt.c	   323                  {
+; ..\Configurations\Debug\sync_on_halt.c	   324                          continue;
+; ..\Configurations\Debug\sync_on_halt.c	   325                  }
+; ..\Configurations\Debug\sync_on_halt.c	   326  
+; ..\Configurations\Debug\sync_on_halt.c	   327                  if (       (((ebu_addrselx->B.BASE >> 16) & 0xfU) == _EBU)
+; ..\Configurations\Debug\sync_on_halt.c	   328                          || (ebu_addrselx->B.ALTENAB && (ebu_addrselx->B.ALTSEG == _EBU))
+; ..\Configurations\Debug\sync_on_halt.c	   329                     )
+; ..\Configurations\Debug\sync_on_halt.c	   330                  {
+; ..\Configurations\Debug\sync_on_halt.c	   331                          /* EBU region is accessible via segment specified by _EBU. */
+; ..\Configurations\Debug\sync_on_halt.c	   332  
+; ..\Configurations\Debug\sync_on_halt.c	   333                          /* Calculate start address of region. First, bits 28-31. */
+; ..\Configurations\Debug\sync_on_halt.c	   334                          region_addr_u = ((unsigned int) _EBU << 28);
+; ..\Configurations\Debug\sync_on_halt.c	   335  
+; ..\Configurations\Debug\sync_on_halt.c	   336                          /* Add bits 12-27. */
+; ..\Configurations\Debug\sync_on_halt.c	   337                          region_addr_u +=        ((unsigned int) (ebu_addrselx->B.BASE & 0xffff) << 12)
+; ..\Configurations\Debug\sync_on_halt.c	   338                                                  & (0xffffffffU << (27 - ebu_addrselx->B.MASK));
+; ..\Configurations\Debug\sync_on_halt.c	   339  
+; ..\Configurations\Debug\sync_on_halt.c	   340                          /* Size measured in 16-byte (128-bit) cache lines.
+; ..\Configurations\Debug\sync_on_halt.c	   341                           * For example, when MASK equals 15, the size is
+; ..\Configurations\Debug\sync_on_halt.c	   342                           * 4 kBytes, i.e. 256 lines. */
+; ..\Configurations\Debug\sync_on_halt.c	   343                          line_count = 1 << (23 - ebu_addrselx->B.MASK);
+; ..\Configurations\Debug\sync_on_halt.c	   344  
+; ..\Configurations\Debug\sync_on_halt.c	   345                          line_addr = (unsigned char *) region_addr_u;
+; ..\Configurations\Debug\sync_on_halt.c	   346  
+; ..\Configurations\Debug\sync_on_halt.c	   347                          for (line_index = 0; line_index < line_count; line_index++)
+; ..\Configurations\Debug\sync_on_halt.c	   348                          {
+; ..\Configurations\Debug\sync_on_halt.c	   349                                  __cacheawi(line_addr);
+; ..\Configurations\Debug\sync_on_halt.c	   350  
+; ..\Configurations\Debug\sync_on_halt.c	   351                                  line_addr += 16;
+; ..\Configurations\Debug\sync_on_halt.c	   352                          }
+; ..\Configurations\Debug\sync_on_halt.c	   353                  }
+; ..\Configurations\Debug\sync_on_halt.c	   354          }
+; ..\Configurations\Debug\sync_on_halt.c	   355  #endif /* #ifdef _EBU */
+; ..\Configurations\Debug\sync_on_halt.c	   356  
+; ..\Configurations\Debug\sync_on_halt.c	   357  #ifdef _DCACHE_0_ADDRESS
+; ..\Configurations\Debug\sync_on_halt.c	   358          line_count = (_DCACHE_0_SIZE * 1024) / 16;
+; ..\Configurations\Debug\sync_on_halt.c	   359          line_addr = (unsigned char *) _DCACHE_0_ADDRESS;
+; ..\Configurations\Debug\sync_on_halt.c	   360  
+; ..\Configurations\Debug\sync_on_halt.c	   361          for (line_index = 0; line_index < line_count; line_index++)
+; ..\Configurations\Debug\sync_on_halt.c	   362          {
+; ..\Configurations\Debug\sync_on_halt.c	   363                  __cacheawi(line_addr);
+; ..\Configurations\Debug\sync_on_halt.c	   364  
+; ..\Configurations\Debug\sync_on_halt.c	   365                  line_addr += 16;
+; ..\Configurations\Debug\sync_on_halt.c	   366          }
+; ..\Configurations\Debug\sync_on_halt.c	   367  #endif
+; ..\Configurations\Debug\sync_on_halt.c	   368  
+; ..\Configurations\Debug\sync_on_halt.c	   369  #ifdef _DCACHE_1_ADDRESS
+; ..\Configurations\Debug\sync_on_halt.c	   370          line_count = (_DCACHE_1_SIZE * 1024) / 16;
+; ..\Configurations\Debug\sync_on_halt.c	   371          line_addr = (unsigned char *) _DCACHE_1_ADDRESS;
+; ..\Configurations\Debug\sync_on_halt.c	   372  
+; ..\Configurations\Debug\sync_on_halt.c	   373          for (line_index = 0; line_index < line_count; line_index++)
+; ..\Configurations\Debug\sync_on_halt.c	   374          {
+; ..\Configurations\Debug\sync_on_halt.c	   375                  __cacheawi(line_addr);
+; ..\Configurations\Debug\sync_on_halt.c	   376  
+; ..\Configurations\Debug\sync_on_halt.c	   377                  line_addr += 16;
+; ..\Configurations\Debug\sync_on_halt.c	   378          }
+; ..\Configurations\Debug\sync_on_halt.c	   379  #endif
+; ..\Configurations\Debug\sync_on_halt.c	   380  
+; ..\Configurations\Debug\sync_on_halt.c	   381  
+; ..\Configurations\Debug\sync_on_halt.c	   382  #ifdef _DCACHE_LINES
+; ..\Configurations\Debug\sync_on_halt.c	   383          /* In the case of a TC1.6E core, there is only a Data Read Buffer (DRB),
+; ..\Configurations\Debug\sync_on_halt.c	   384           * not a real cache, and as a result a single __cacheiwi(...) would
+; ..\Configurations\Debug\sync_on_halt.c	   385           * actually suffice. However, the loop also works. */
+; ..\Configurations\Debug\sync_on_halt.c	   386          line_addr = (unsigned char *) _DCACHE_OFFSET;
+	movh.a	a15,#32768
+.L36:
+
+; ..\Configurations\Debug\sync_on_halt.c	   387  
+; ..\Configurations\Debug\sync_on_halt.c	   388          for (line_index = 0; line_index < _DCACHE_LINES; line_index++)
+	lea	a2,127
+.L2:
+
+; ..\Configurations\Debug\sync_on_halt.c	   389          {
+; ..\Configurations\Debug\sync_on_halt.c	   390                  for (way_index = 0; way_index < _DCACHE_WAYS; way_index++)
+	mov.aa	a4,a15
+.L58:
+	mov.a	a5,#1
+.L3:
+
+; ..\Configurations\Debug\sync_on_halt.c	   391                  {
+; ..\Configurations\Debug\sync_on_halt.c	   392                          __cacheiwi( line_addr+way_index );
+	cachei.wi	[a4+]1
+.L59:
+	loop	a5,.L3
+.L60:
+
+; ..\Configurations\Debug\sync_on_halt.c	   393                  }
+; ..\Configurations\Debug\sync_on_halt.c	   394  
+; ..\Configurations\Debug\sync_on_halt.c	   395                  line_addr += (1 << _DCACHE_LINE_INDEX);
+	lea	a15,[a15]32
+	loop	a2,.L2
+
+; ..\Configurations\Debug\sync_on_halt.c	   396          }
+; ..\Configurations\Debug\sync_on_halt.c	   397  #endif
+; ..\Configurations\Debug\sync_on_halt.c	   398  
+; ..\Configurations\Debug\sync_on_halt.c	   399          /* **********************************************************
+; ..\Configurations\Debug\sync_on_halt.c	   400           * Wait for code cache flushing to complete.
+; ..\Configurations\Debug\sync_on_halt.c	   401           */
+; ..\Configurations\Debug\sync_on_halt.c	   402  #ifdef _ICACHE_BIT0
+; ..\Configurations\Debug\sync_on_halt.c	   403          while (_ICACHE_BIT0 || _ICACHE_BIT1);
+; ..\Configurations\Debug\sync_on_halt.c	   404  #endif
+; ..\Configurations\Debug\sync_on_halt.c	   405  
+; ..\Configurations\Debug\sync_on_halt.c	   406  #ifdef _ICACHE_BIT0_R
+; ..\Configurations\Debug\sync_on_halt.c	   407          while (_ICACHE_BIT0_R || _ICACHE_BIT1_R);
+.L4:
+.L5:
+	mfcr	d15,#37380
+	jnz.t	d15:0,.L5
+.L61:
+	mfcr	d15,#37380
+	jnz.t	d15:1,.L4
+.L62:
+
+; ..\Configurations\Debug\sync_on_halt.c	   408  #endif
+; ..\Configurations\Debug\sync_on_halt.c	   409  
+; ..\Configurations\Debug\sync_on_halt.c	   410          /* ***************************************************************************************
+; ..\Configurations\Debug\sync_on_halt.c	   411           * Restore registers. */
+; ..\Configurations\Debug\sync_on_halt.c	   412  
+; ..\Configurations\Debug\sync_on_halt.c	   413          /* If we switched to supervisor mode above, this restores the prior mode
+; ..\Configurations\Debug\sync_on_halt.c	   414           * as well. */
+; ..\Configurations\Debug\sync_on_halt.c	   415          __mtcr(PSW, _sync_on_halt_ucx[1]);
+	ld.w	d15,_sync_on_halt_ucx+4
+.L63:
+	mtcr	#65028,d15
+	isync
+.L64:
+
+; ..\Configurations\Debug\sync_on_halt.c	   416          __asm("lducx _sync_on_halt_ucx");
+	lducx _sync_on_halt_ucx
+.L65:
+
+; ..\Configurations\Debug\sync_on_halt.c	   417          __asm("ldlcx _sync_on_halt_lcx");
+	ldlcx _sync_on_halt_lcx
+.L66:
+
+; ..\Configurations\Debug\sync_on_halt.c	   418  
+; ..\Configurations\Debug\sync_on_halt.c	   419          /* ***************************************************************************************
+; ..\Configurations\Debug\sync_on_halt.c	   420           * Flush pipeline. */
+; ..\Configurations\Debug\sync_on_halt.c	   421  
+; ..\Configurations\Debug\sync_on_halt.c	   422          __dsync();              /* Synchronize data. */
+	dsync
+.L67:
+
+; ..\Configurations\Debug\sync_on_halt.c	   423          __isync();              /* Synchronize instructions. */
+	isync
+.L68:
+
+; ..\Configurations\Debug\sync_on_halt.c	   424          __nop();                /*  */
+	nop
+.L69:
+
+; ..\Configurations\Debug\sync_on_halt.c	   425          __nop();                /* TC113_CPU9. */
+	nop
+.L70:
+
+; ..\Configurations\Debug\sync_on_halt.c	   426  
+; ..\Configurations\Debug\sync_on_halt.c	   427          /* No function call should be used here, because the CSA may not have
+; ..\Configurations\Debug\sync_on_halt.c	   428           * been initialized yet. */
+; ..\Configurations\Debug\sync_on_halt.c	   429          __asm("j _sync_on_halt_end");
+	j _sync_on_halt_end
+.L71:
+
+; ..\Configurations\Debug\sync_on_halt.c	   430          return;
+; ..\Configurations\Debug\sync_on_halt.c	   431  }
+	ret
+.L29:
+	
+___sync_on_halt_function_end:
+	.size	_sync_on_halt,___sync_on_halt_function_end-_sync_on_halt
+.L23:
+	; End of function
+	
+	.sdecl	'.zbss.clone.sync_on_halt._sync_on_halt_lcx',data,cluster('_sync_on_halt_lcx') at 0xd0003f80
+	.sect	'.zbss.clone.sync_on_halt._sync_on_halt_lcx'
+	.global	_sync_on_halt_lcx
+	.align	64
+_sync_on_halt_lcx:	.type	object
+	.size	_sync_on_halt_lcx,64
+	.space	64
+	.sdecl	'.zbss.clone.sync_on_halt._sync_on_halt_ucx',data,cluster('_sync_on_halt_ucx') at 0xd0003fc0
+	.sect	'.zbss.clone.sync_on_halt._sync_on_halt_ucx'
+	.global	_sync_on_halt_ucx
+	.align	64
+_sync_on_halt_ucx:	.type	object
+	.size	_sync_on_halt_ucx,64
+	.space	64
+	.calls	'_sync_on_halt_end','',0
+	.calls	'_sync_on_halt','',0
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L11:
+	.word	438
+	.half	3
+	.word	.L12
+	.byte	4
+.L10:
+	.byte	1
+	.byte	'..\\Configurations\\Debug\\sync_on_halt.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\',0,12,1
+	.word	.L13
+	.byte	2
+	.byte	'unsigned char',0,1,8
+.L30:
+	.byte	3
+	.word	170
+	.byte	4
+	.byte	'__cacheiwi',0,1,1,1,1,5
+	.byte	'p',0
+	.word	187
+	.byte	0,2
+	.byte	'int',0,4,5,4
+	.byte	'__mtcr',0,1,1,1,1,6
+	.word	216
+	.byte	6
+	.word	216
+	.byte	0,7
+	.word	216
+	.byte	8
+	.byte	'__mfcr',0
+	.word	246
+	.byte	1,1,1,1,6
+	.word	216
+	.byte	0,9
+	.byte	'__debug',0,1,1,1,1,9
+	.byte	'__nop',0,1,1,1,1,9
+	.byte	'__isync',0,1,1,1,1,9
+	.byte	'__dsync',0,1,1,1,1
+.L32:
+	.byte	2
+	.byte	'unsigned int',0,4,7,2
+	.byte	'short int',0,2,5,10
+	.byte	'__wchar_t',0,1,1,1
+	.word	339
+	.byte	10
+	.byte	'__size_t',0,1,1,1
+	.word	323
+	.byte	10
+	.byte	'__ptrdiff_t',0,1,1,1
+	.word	216
+	.byte	11,1,3
+	.word	407
+	.byte	10
+	.byte	'__codeptr',0,1,1,1
+	.word	409
+.L35:
+	.byte	12,64
+	.word	323
+	.byte	13,15,0,0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L12:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,36,0,3,8,11,15,62,15,0,0,3,15,0,73,19,0,0,4,46,1,3,8,54
+	.byte	15,39,12,63,12,60,12,0,0,5,5,0,3,8,73,19,0,0,6,5,0,73,19,0,0,7,53,0,73,19,0,0,8,46,1,3,8,73,19,54,15,39
+	.byte	12,63,12,60,12,0,0,9,46,0,3,8,54,15,39,12,63,12,60,12,0,0,10,22,0,3,8,58,15,59,15,57,15,73,19,0,0,11,21
+	.byte	0,54,15,0,0,12,1,1,11,15,73,19,0,0,13,33,0,47,15,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L13:
+	.word	.L38-.L37
+.L37:
+	.half	3
+	.word	.L40-.L39
+.L39:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\Configurations\\Debug\\sync_on_halt.c',0,0,0,0,0
+.L40:
+.L38:
+	.sdecl	'.debug_info',debug,cluster('_sync_on_halt_end')
+	.sect	'.debug_info'
+.L14:
+	.word	223
+	.half	3
+	.word	.L15
+	.byte	4,1
+	.byte	'..\\Configurations\\Debug\\sync_on_halt.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\',0,12,1
+	.word	.L17,.L16
+	.byte	2
+	.word	.L10
+	.byte	3
+	.byte	'_sync_on_halt_end',0,1,98,13,1,1,1
+	.word	.L7,.L28,.L6
+	.byte	4
+	.word	.L7,.L28
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('_sync_on_halt_end')
+	.sect	'.debug_abbrev'
+.L15:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('_sync_on_halt_end')
+	.sect	'.debug_line'
+.L16:
+	.word	.L42-.L41
+.L41:
+	.half	3
+	.word	.L44-.L43
+.L43:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\Configurations\\Debug\\sync_on_halt.c',0,0,0,0,0
+.L44:
+	.byte	5,14,7,0,5,2
+	.word	.L7
+	.byte	3,227,0,1,5,16,9
+	.half	.L45-.L7
+	.byte	3,1,1,5,1,9
+	.half	.L46-.L45
+	.byte	3,1,1,7,9
+	.half	.L18-.L46
+	.byte	0,1,1
+.L42:
+	.sdecl	'.debug_ranges',debug,cluster('_sync_on_halt_end')
+	.sect	'.debug_ranges'
+.L17:
+	.word	-1,.L7,0,.L18-.L7,0,0
+	.sdecl	'.debug_info',debug,cluster('_sync_on_halt')
+	.sect	'.debug_info'
+.L19:
+	.word	290
+	.half	3
+	.word	.L20
+	.byte	4,1
+	.byte	'..\\Configurations\\Debug\\sync_on_halt.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\',0,12,1
+	.word	.L22,.L21
+	.byte	2
+	.word	.L10
+	.byte	3
+	.byte	'_sync_on_halt',0,1,107,25,1,1,1
+	.word	.L9,.L29,.L8
+	.byte	4
+	.word	.L9,.L29
+	.byte	5
+	.byte	'line_addr',0,1,204,1,33
+	.word	.L30,.L31
+	.byte	5
+	.byte	'line_index',0,1,205,1,33
+	.word	.L32,.L33
+	.byte	5
+	.byte	'way_index',0,1,206,1,33
+	.word	.L32,.L34
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('_sync_on_halt')
+	.sect	'.debug_abbrev'
+.L20:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,11,1,17,1,18,1,0,0,5,52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('_sync_on_halt')
+	.sect	'.debug_line'
+.L21:
+	.word	.L48-.L47
+.L47:
+	.half	3
+	.word	.L50-.L49
+.L49:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\Configurations\\Debug\\sync_on_halt.c',0,0,0,0,0
+.L50:
+	.byte	5,9,7,0,5,2
+	.word	.L9
+	.byte	3,247,1,1,9
+	.half	.L51-.L9
+	.byte	3,1,1,5,50,9
+	.half	.L52-.L51
+	.byte	3,4,1,5,71,9
+	.half	.L53-.L52
+	.byte	1,5,15,9
+	.half	.L54-.L53
+	.byte	1,5,9,9
+	.half	.L55-.L54
+	.byte	3,53,1,9
+	.half	.L56-.L55
+	.byte	3,1,1,5,21,9
+	.half	.L57-.L56
+	.byte	3,207,0,1,5,56,9
+	.half	.L36-.L57
+	.byte	3,2,1,5,74,9
+	.half	.L2-.L36
+	.byte	3,2,1,5,61,9
+	.half	.L58-.L2
+	.byte	1,5,35,9
+	.half	.L3-.L58
+	.byte	3,2,1,5,61,9
+	.half	.L59-.L3
+	.byte	3,126,1,5,27,7,9
+	.half	.L60-.L59
+	.byte	3,5,1,5,56,3,121,1,5,16,7,9
+	.half	.L5-.L60
+	.byte	3,19,1,5,34,9
+	.half	.L61-.L5
+	.byte	1,5,38,9
+	.half	.L62-.L61
+	.byte	3,8,1,5,15,9
+	.half	.L63-.L62
+	.byte	1,5,9,9
+	.half	.L64-.L63
+	.byte	3,1,1,9
+	.half	.L65-.L64
+	.byte	3,1,1,5,16,9
+	.half	.L66-.L65
+	.byte	3,5,1,9
+	.half	.L67-.L66
+	.byte	3,1,1,5,14,9
+	.half	.L68-.L67
+	.byte	3,1,1,9
+	.half	.L69-.L68
+	.byte	3,1,1,5,9,9
+	.half	.L70-.L69
+	.byte	3,4,1,5,1,9
+	.half	.L71-.L70
+	.byte	3,2,1,7,9
+	.half	.L23-.L71
+	.byte	0,1,1
+.L48:
+	.sdecl	'.debug_ranges',debug,cluster('_sync_on_halt')
+	.sect	'.debug_ranges'
+.L22:
+	.word	-1,.L9,0,.L23-.L9,0,0
+	.sdecl	'.debug_info',debug,cluster('_sync_on_halt_lcx')
+	.sect	'.debug_info'
+.L24:
+	.word	201
+	.half	3
+	.word	.L25
+	.byte	4,1
+	.byte	'..\\Configurations\\Debug\\sync_on_halt.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\',0,12,1,2
+	.word	.L10
+	.byte	3
+	.byte	'_sync_on_halt_lcx',0,1,94,41
+	.word	.L35
+	.byte	1,5,3
+	.word	_sync_on_halt_lcx
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('_sync_on_halt_lcx')
+	.sect	'.debug_abbrev'
+.L25:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('_sync_on_halt_ucx')
+	.sect	'.debug_info'
+.L26:
+	.word	201
+	.half	3
+	.word	.L27
+	.byte	4,1
+	.byte	'..\\Configurations\\Debug\\sync_on_halt.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\ipbcode\\pedalTworkSpace1\\pedalTworkSpace\\NewPositionControl\\Debug\\',0,12,1,2
+	.word	.L10
+	.byte	3
+	.byte	'_sync_on_halt_ucx',0,1,95,41
+	.word	.L35
+	.byte	1,5,3
+	.word	_sync_on_halt_ucx
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('_sync_on_halt_ucx')
+	.sect	'.debug_abbrev'
+.L27:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_loc',debug,cluster('_sync_on_halt')
+	.sect	'.debug_loc'
+.L8:
+	.word	-1,.L9,0,.L29-.L9
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L31:
+	.word	-1,.L9,.L36-.L9,.L29-.L9
+	.half	1
+	.byte	111
+	.word	0,0
+.L33:
+	.word	0,0
+.L34:
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('_sync_on_halt_end')
+	.sect	'.debug_loc'
+.L6:
+	.word	-1,.L7,0,.L28-.L7
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L72:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,27,8,26,8,28,8,29,8,30,8,31,8,34,8,35,8,32,8,33,8,16,8,17,8,24,8,25,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('_sync_on_halt_end')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L72,.L7,.L28-.L7
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('_sync_on_halt')
+	.sect	'.debug_frame'
+	.word	20
+	.word	.L72,.L9,.L29-.L9
+	.byte	8,19,8,22,8,23,0,0
+
+; ..\Configurations\Debug\sync_on_halt.c	   432  #endif
+
+	; Module end

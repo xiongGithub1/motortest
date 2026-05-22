@@ -1,0 +1,112 @@
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	..\Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.c
+..\Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.c :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Configurations\Ifx_Cfg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Configurations\Ifx_Cfg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	..\Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.h
+..\Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.h :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	..\Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Compilers.h
+..\Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Compilers.h :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	..\Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_CompilersTasking.h
+..\Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_CompilersTasking.h :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Configurations\Ifx_Cfg_Ssw.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Configurations\Ifx_Cfg_Ssw.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_LegacySwCfg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_LegacySwCfg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Pms\Std\IfxPmsEvr.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Pms\Std\IfxPmsEvr.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\_Impl\IfxPms_cfg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\_Impl\IfxPms_cfg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\IfxCpu.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\IfxCpu.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\_Impl\IfxCpu_cfg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\_Impl\IfxCpu_cfg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\IfxCpu_Intrinsics.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\IfxCpu_Intrinsics.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\Ifx_Types.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\Ifx_Types.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Platform\Tricore\Compilers\Compilers.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Platform\Tricore\Compilers\Compilers.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Platform\Tricore\Compilers\CompilerTasking.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Platform\Tricore\Compilers\CompilerTasking.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"D:\Program Files (x86)\TASKING\TriCore v6.2r2\ctc\include\stddef.h"
+"D:\Program Files (x86)\TASKING\TriCore v6.2r2\ctc\include\stddef.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\Platform_Types.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\Platform_Types.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\Ifx_TypesTasking.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\Ifx_TypesTasking.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\IfxCpu_IntrinsicsTasking.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\IfxCpu_IntrinsicsTasking.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxCpu_reg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxCpu_reg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxCpu_regdef.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxCpu_regdef.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\Ifx_TypesReg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\Ifx_TypesReg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxSrc_reg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxSrc_reg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxSrc_regdef.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxSrc_regdef.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxScu_reg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxScu_reg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxScu_regdef.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxScu_regdef.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxStm_reg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxStm_reg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxStm_regdef.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxStm_regdef.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\_Impl\IfxScu_cfg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\_Impl\IfxScu_cfg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxScu_bf.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxScu_bf.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Service\CpuGeneric\_Utilities\Ifx_Assert.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Service\CpuGeneric\_Utilities\Ifx_Assert.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\Ifx_Types.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\Ifx_Types.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Scu\Std\IfxScuWdt.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Scu\Std\IfxScuWdt.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\Ifx_Types.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\Ifx_Types.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Scu\Std\IfxScuWdt.asm.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Scu\Std\IfxScuWdt.asm.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\Ifx_Types.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\Ifx_Types.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Scu\Std\IfxScuCcu.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Scu\Std\IfxScuCcu.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Scu\Std\IfxScuWdt.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Scu\Std\IfxScuWdt.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\IfxCpu.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Cpu\Std\IfxCpu.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\_PinMap\IfxScu_PinMap.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\_PinMap\IfxScu_PinMap.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Port\Std\IfxPort.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Port\Std\IfxPort.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\_Impl\IfxPort_cfg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\_Impl\IfxPort_cfg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxPort_reg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxPort_reg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxPort_regdef.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxPort_regdef.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Scu\Std\IfxScuWdt.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Scu\Std\IfxScuWdt.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Service\CpuGeneric\_Utilities\Ifx_Assert.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Service\CpuGeneric\_Utilities\Ifx_Assert.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxSmu_reg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxSmu_reg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxSmu_regdef.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxSmu_regdef.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxDmu_reg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxDmu_reg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxDmu_regdef.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxDmu_regdef.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxPms_bf.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxPms_bf.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxPms_reg.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxPms_reg.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxPms_regdef.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxPms_regdef.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Scu\Std\IfxScuCcu.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\iLLD\TC36A\Tricore\Scu\Std\IfxScuCcu.h" :
+Libraries\Infra\Ssw\TC36A\Tricore\Ifx_Ssw_Infra.o :	"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxCpu_bf.h"
+"E:\ipbcode\pedalTworkSpace1\pedalTworkSpace\NewPositionControl\Libraries\Infra\Sfr\TC36A\_Reg\IfxCpu_bf.h" :
